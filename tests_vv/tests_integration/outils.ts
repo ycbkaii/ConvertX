@@ -1,13 +1,4 @@
 // Utilitaires partagés par les tests d'intégration
-//
-// Les pages de ConvertX importent src/index.tsx, qui au chargement :
-//   - ouvre la base (DB_PATH), lance le serveur (PORT) et la suppression automatique (clearJobs).
-// On doit donc régler l'environnement AVANT tout import du code source, d'où les imports
-// dynamiques (await import) dans les fonctions ci-dessous.
-//
-// Les dossiers de fichiers sont codés en dur dans src/index.tsx (./data/uploads et ./data/output).
-// On utilise des identifiants d'utilisateurs très grands (990001...) pour ne jamais toucher
-// aux données réelles, et on les supprime à la fin.
 
 import type { Database } from "bun:sqlite";
 import { afterAll, spyOn } from "bun:test";
