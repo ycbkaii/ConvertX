@@ -1,5 +1,7 @@
 # Rapport VV
 
+## Auteurs : Guillaume BARON et Yanis Chiouar 
+
 ## Description du projet
 
 ### Qu'est ce que c'est ?
