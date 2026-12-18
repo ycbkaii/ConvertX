@@ -1,6 +1,6 @@
 # Rapport VV
 
-## Auteurs : Guillaume BARON et Yanis Chiouar 
+## Auteurs : Guillaume BARON et Yanis CHIOUAR 
 
 ## Description du projet
 
